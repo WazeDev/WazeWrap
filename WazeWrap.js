@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WazeWrap
 // @namespace    https://greasyfork.org/users/30701-justins83-waze
-// @version      2026.05.03.01
+// @version      2026.12.20.00
 // @description  Self-contained WazeWrap with no external dependencies - includes toastr library and CSS
 // @author       JustinS83/MapOMatic/JS55CT
 // @include      https://beta.waze.com/*editor*
@@ -1029,7 +1029,7 @@ button.toast-close-button {
     this.ShowScriptUpdate = function (scriptName, version, updateHTML, greasyforkLink = '', forumLink = '') {
       let settings;
       function loadSettings() {
-        var loadedSettings = $.parseJSON(localStorage.getItem('WWScriptUpdate'));
+        var loadedSettings = JSON.parse(localStorage.getItem('WWScriptUpdate'));
         var defaultSettings = {
           ScriptUpdateHistory: {},
         };
